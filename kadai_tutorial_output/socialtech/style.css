@@ -4,9 +4,7 @@
 
 /* PC スマホ共通スタイル */
 
-#nav-sp { display: none; }
-
-#nav-sp { display: block; }
+#nav-sp, #menu-sp { display: none; }
 
 * {
   box-sizing: border-box;
